@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>HYJ Space</title><link>https://HYJ-hello.github.io</link><description>相信是一种力量</description><copyright>HYJ Space</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://HYJ-hello.github.io</link></image><lastBuildDate>Sun, 08 Nov 2026 07:22:31 +0000</lastBuildDate><managingEditor>HYJ Space</managingEditor><ttl>60</ttl><webMaster>HYJ Space</webMaster><item><title>记一次AI辅助开发AI简易客户端经历</title><link>https://HYJ-hello.github.io/post/ji-yi-ci-AI-fu-zhu-kai-fa-AI-jian-yi-ke-hu-duan-jing-li.html</link><description># 从一行 Python 脚本到公网 AI 聊天客户端：一次完整的踩坑复盘
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0"><channel><title>HYJ Space</title><link>https://hyj.dpdns.org</link><description>相信是一种力量</description><copyright>HYJ Space</copyright><docs>http://www.rssboard.org/rss-specification</docs><generator>python-feedgen</generator><image><url>https://github.githubassets.com/favicons/favicon.svg</url><title>avatar</title><link>https://hyj.dpdns.org</link></image><lastBuildDate>Sat, 26 Dec 2026 14:25:40 +0000</lastBuildDate><managingEditor>HYJ Space</managingEditor><ttl>60</ttl><webMaster>HYJ Space</webMaster><item><title>记一次AI辅助开发AI简易客户端经历</title><link>https://hyj.dpdns.org/post/ji-yi-ci-AI-fu-zhu-kai-fa-AI-jian-yi-ke-hu-duan-jing-li.html</link><description># 从一行 Python 脚本到公网 AI 聊天客户端：一次完整的踩坑复盘
 
-&gt; 记录一次从'调用 DeepSeek API'到'部署一个可以给任何设备访问的聊天客户端'的完整经历。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/ji-yi-ci-AI-fu-zhu-kai-fa-AI-jian-yi-ke-hu-duan-jing-li.html</guid><pubDate>Sun, 08 Nov 2026 07:20:08 +0000</pubDate></item><item><title>变量（variable）</title><link>https://HYJ-hello.github.io/post/bian-liang-%EF%BC%88variable%EF%BC%89.html</link><description># 变量
+&gt; 记录一次从'调用 DeepSeek API'到'部署一个可以给任何设备访问的聊天客户端'的完整经历。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/ji-yi-ci-AI-fu-zhu-kai-fa-AI-jian-yi-ke-hu-duan-jing-li.html</guid><pubDate>Sun, 08 Nov 2026 07:20:08 +0000</pubDate></item><item><title>变量（variable）</title><link>https://hyj.dpdns.org/post/bian-liang-%EF%BC%88variable%EF%BC%89.html</link><description># 变量
 
 ## 格式
 
@@ -27,7 +27,7 @@ public class Variable_Demo {
     }
 }
 
-```。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/bian-liang-%EF%BC%88variable%EF%BC%89.html</guid><pubDate>Fri, 10 Jul 2026 03:02:06 +0000</pubDate></item><item><title>字面量(Literal)</title><link>https://HYJ-hello.github.io/post/zi-mian-liang-%28Literal%29.html</link><description># 字面量(Literal)
+```。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/bian-liang-%EF%BC%88variable%EF%BC%89.html</guid><pubDate>Fri, 10 Jul 2026 03:02:06 +0000</pubDate></item><item><title>字面量(Literal)</title><link>https://hyj.dpdns.org/post/zi-mian-liang-%28Literal%29.html</link><description># 字面量(Literal)
 
 ```java
 //01-字面量知识点
@@ -52,7 +52,7 @@ public class Literal_Demo {
 
 ```
 
-。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/zi-mian-liang-%28Literal%29.html</guid><pubDate>Fri, 10 Jul 2026 03:00:57 +0000</pubDate></item><item><title>Test2</title><link>https://HYJ-hello.github.io/post/Test2.html</link><description>又一个test文件罢了。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/Test2.html</guid><pubDate>Fri, 10 Jul 2026 02:42:00 +0000</pubDate></item><item><title>BeautifulSoup`和 csv 的常用方法速查表</title><link>https://HYJ-hello.github.io/post/BeautifulSoup%60-he-%20csv%20-de-chang-yong-fang-fa-su-cha-biao.html</link><description>---
+。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/zi-mian-liang-%28Literal%29.html</guid><pubDate>Fri, 10 Jul 2026 03:00:57 +0000</pubDate></item><item><title>Test2</title><link>https://hyj.dpdns.org/post/Test2.html</link><description>又一个test文件罢了。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/Test2.html</guid><pubDate>Fri, 10 Jul 2026 02:42:00 +0000</pubDate></item><item><title>BeautifulSoup`和 csv 的常用方法速查表</title><link>https://hyj.dpdns.org/post/BeautifulSoup%60-he-%20csv%20-de-chang-yong-fang-fa-su-cha-biao.html</link><description>---
 
 ## 🍜 BeautifulSoup 常用方法
 
@@ -178,7 +178,7 @@ with open('out.csv', 'r', encoding='utf-8-sig') as f:
 
 ---
 
-。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/BeautifulSoup%60-he-%20csv%20-de-chang-yong-fang-fa-su-cha-biao.html</guid><pubDate>Mon, 04 May 2026 05:43:00 +0000</pubDate></item><item><title>[Farbic 1.20.1 MOD]开发笔记2</title><link>https://HYJ-hello.github.io/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-2.html</link><description># 加入物品到创造模式物品栏
+。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/BeautifulSoup%60-he-%20csv%20-de-chang-yong-fang-fa-su-cha-biao.html</guid><pubDate>Mon, 04 May 2026 05:43:00 +0000</pubDate></item><item><title>[Farbic 1.20.1 MOD]开发笔记2</title><link>https://hyj.dpdns.org/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-2.html</link><description># 加入物品到创造模式物品栏
 
 ## 法一，加入到原版物品栏
 
@@ -198,7 +198,7 @@ private static void addItemToItemGroup(FabricItemGroupEntries entries){
 ```java
 public  static void registerItems() {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.NATURAL).register(ModItems::addItemToItemGroup);
-        //ItemGroupEvents.modifyEntriesEvent(...)这是一个事件触发器，专门用来修改创造模式物品栏。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-2.html</guid><pubDate>Fri, 27 Feb 2026 04:33:50 +0000</pubDate></item><item><title>[Farbic 1.20.1 MOD]开发笔记1</title><link>https://HYJ-hello.github.io/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-1.html</link><description># 注册新物品
+        //ItemGroupEvents.modifyEntriesEvent(...)这是一个事件触发器，专门用来修改创造模式物品栏。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-2.html</guid><pubDate>Fri, 27 Feb 2026 04:33:50 +0000</pubDate></item><item><title>[Farbic 1.20.1 MOD]开发笔记1</title><link>https://hyj.dpdns.org/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-1.html</link><description># 注册新物品
 
 ## 完善注册系统
 
@@ -268,7 +268,7 @@ public static Item register(String id, Item item) {
 
 接下来，在models和textures文件夹中各建一个item(物品)和一个block(方块)
 
-再在models/item中创建一个test_item.json文件用来配置物品。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-1.html</guid><pubDate>Fri, 27 Feb 2026 04:30:29 +0000</pubDate></item><item><title>[项目分享]一款未来化的在线元素周期表！</title><link>https://HYJ-hello.github.io/post/%5B-xiang-mu-fen-xiang-%5D-yi-kuan-wei-lai-hua-de-zai-xian-yuan-su-zhou-qi-biao-%EF%BC%81.html</link><description>今天，在github上摸鱼时偶然间发现了这玩意(bushi，感觉挺有意思，就分享一下
+再在models/item中创建一个test_item.json文件用来配置物品。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/%5BFarbic%201.20.1%20MOD%5D-kai-fa-bi-ji-1.html</guid><pubDate>Fri, 27 Feb 2026 04:30:29 +0000</pubDate></item><item><title>[项目分享]一款未来化的在线元素周期表！</title><link>https://hyj.dpdns.org/post/%5B-xiang-mu-fen-xiang-%5D-yi-kuan-wei-lai-hua-de-zai-xian-yuan-su-zhou-qi-biao-%EF%BC%81.html</link><description>今天，在github上摸鱼时偶然间发现了这玩意(bushi，感觉挺有意思，就分享一下
 
 # 项目概览
 链接：https://github.com/SeanWong17/Future-Style-Periodic-Table
@@ -278,7 +278,7 @@ public static Item register(String id, Item item) {
 &lt;img width='1000' height='641' alt='Image' src='https://github.com/user-attachments/assets/307387c2-0885-4ecd-b2b7-a91ef5d9eef5' /&gt;
 
 # 项目特点
-Future Style Periodic Table 是一个运行于现代浏览器的交互式化学元素周期表。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/%5B-xiang-mu-fen-xiang-%5D-yi-kuan-wei-lai-hua-de-zai-xian-yuan-su-zhou-qi-biao-%EF%BC%81.html</guid><pubDate>Sat, 31 Jan 2026 04:02:15 +0000</pubDate></item><item><title>test-1</title><link>https://HYJ-hello.github.io/post/test-1.html</link><description>test
-Hello World！。</description><guid isPermaLink="true">https://HYJ-hello.github.io/post/test-1.html</guid><pubDate>Sat, 31 Jan 2026 03:39:52 +0000</pubDate></item><item><title>关于我</title><link>https://HYJ-hello.github.io/about.html</link><description># 关于 HYJ
+Future Style Periodic Table 是一个运行于现代浏览器的交互式化学元素周期表。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/%5B-xiang-mu-fen-xiang-%5D-yi-kuan-wei-lai-hua-de-zai-xian-yuan-su-zhou-qi-biao-%EF%BC%81.html</guid><pubDate>Sat, 31 Jan 2026 04:02:15 +0000</pubDate></item><item><title>test-1</title><link>https://hyj.dpdns.org/post/test-1.html</link><description>test
+Hello World！。</description><guid isPermaLink="true">https://hyj.dpdns.org/post/test-1.html</guid><pubDate>Sat, 31 Jan 2026 03:39:52 +0000</pubDate></item><item><title>关于我</title><link>https://hyj.dpdns.org/about.html</link><description># 关于 HYJ
 
-你好，欢迎来到我的博客空间。</description><guid isPermaLink="true">https://HYJ-hello.github.io/about.html</guid><pubDate>Fri, 10 Jul 2026 03:22:34 +0000</pubDate></item></channel></rss>
+你好，欢迎来到我的博客空间。</description><guid isPermaLink="true">https://hyj.dpdns.org/about.html</guid><pubDate>Fri, 10 Jul 2026 03:22:34 +0000</pubDate></item></channel></rss>

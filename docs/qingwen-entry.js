@@ -9,14 +9,18 @@
  *    trailing arrow, same hover / active feedback), plus a small project card.
  *
  * Projects:
- *   https://hyj-hello.github.io/qingwen-ai/
- *   https://hyj-hello.github.io/you-say-i-guess-2027/
+ *   https://hyj.dpdns.org/qingwen-ai/
+ *   https://hyj.dpdns.org/you-say-i-guess-2027/
+ *
+ * Project URLs are root-relative so the entries keep working on both the
+ * custom domain (hyj.dpdns.org) and the github.io address, with no redirect
+ * or mixed-content blocking.
  */
 (function () {
   'use strict';
 
-  var QINGWEN_URL = 'https://hyj-hello.github.io/qingwen-ai/';
-  var NEWYEAR_URL = 'https://hyj-hello.github.io/you-say-i-guess-2027/';
+  var QINGWEN_URL = '/qingwen-ai/';
+  var NEWYEAR_URL = '/you-say-i-guess-2027/';
   var ENTRY_ID = 'qingwenEntry';
   var NEWYEAR_ID = 'newyearEntry';
   var NEWYEAR_STYLE_ID = 'newyearEntryStyle';
